@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PMV Group Limited | Strategic Business & Management Consultancy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Public Sans', sans-serif; }
+        
+        .hero-overlay {
+            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.9)), 
+                        url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=2069&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .border-gradient {
+            border-image: linear-gradient(to right, #3b82f6, #94a3b8) 1;
+        }
+
+        .card-stat:hover {
+            transform: translateY(-5px);
+            border-color: #3b82f6;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900 antialiased">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-slate-900 flex items-center justify-center rounded-lg shadow-xl">
+                    <span class="text-white font-bold text-xl tracking-tighter">P</span>
+                </div>
+                <div class="leading-none">
+                    <span class="text-xl font-extrabold tracking-tight text-slate-900 block uppercase">PMV GROUP</span>
+                    <span class="text-[9px] uppercase tracking-[0.4em] font-bold text-blue-600">Limited</span>
+                </div>
+            </div>
+            <div class="hidden md:flex space-x-10 text-[11px] font-bold uppercase tracking-widest text-slate-500">
+                <a href="#home" class="hover:text-blue-600 transition">Beranda</a>
+                <a href="#solutions" class="hover:text-blue-600 transition">Solusi</a>
+                <a href="#profile" class="hover:text-blue-600 transition">Profil</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Kontak</a>
+            </div>
+            <a href="#contact" class="bg-blue-600 text-white px-6 py-2.5 rounded-full text-[11px] font-bold hover:bg-slate-900 transition shadow-lg shadow-blue-100 uppercase tracking-widest">
+                Konsultasi
+            </a>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-overlay h-screen flex items-center px-6">
+        <div class="max-w-7xl mx-auto w-full pt-20">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-blue-600/20 border border-blue-500/30 text-blue-400 text-[10px] font-bold mb-8 uppercase tracking-[0.2em]">
+                    <i class="fas fa-briefcase"></i> Bespoke Management Consultancy
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-8 leading-[1.1] tracking-tight uppercase">
+                    Mengarahkan <span class="text-blue-500">Pertumbuhan</span> Bisnis Secara Strategis.
+                </h1>
+                <p class="text-lg text-slate-400 mb-10 leading-relaxed max-w-xl font-light">
+                    PMV Group Limited memberikan wawasan ahli dan strategi manajemen inovatif untuk membantu organisasi menavigasi tantangan pasar dari pusat bisnis Bournemouth.
+                </p>
+                <div class="flex flex-wrap gap-5">
+                    <a href="#solutions" class="bg-blue-600 text-white px-10 py-4 font-bold uppercase text-xs tracking-widest hover:bg-white hover:text-blue-600 transition rounded shadow-xl shadow-blue-900/20">
+                        Eksplorasi Solusi
+                    </a>
+                    <a href="#profile" class="border border-slate-600 text-white px-10 py-4 font-bold uppercase text-xs tracking-widest hover:bg-white hover:text-slate-900 transition rounded">
+                        Tentang Kami
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="solutions" class="py-24 px-6 bg-slate-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
+                <div>
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-slate-900 mb-4 uppercase tracking-tighter">Bidang Keahlian</h2>
+                    <div class="w-20 h-1.5 bg-blue-600 mb-4"></div>
+                </div>
+                <p class="text-slate-500 max-w-md italic border-l-4 border-slate-200 pl-4">
+                    "Kami membantu mengubah kompleksitas menjadi kejelasan melalui pendekatan manajemen yang berpusat pada hasil."
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-12 rounded-xl border border-slate-100 card-stat transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <i class="fas fa-chart-line text-3xl text-blue-600 mb-8"></i>
+                    <h4 class="text-lg font-bold mb-4 uppercase tracking-wide">Business Strategy</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed font-light">Perencanaan jangka panjang untuk ekspansi pasar, analisis kompetitif, dan peningkatan profitabilitas perusahaan.</p>
+                </div>
+                <div class="bg-white p-12 rounded-xl border border-slate-100 card-stat transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <i class="fas fa-sync-alt text-3xl text-blue-600 mb-8"></i>
+                    <h4 class="text-lg font-bold mb-4 uppercase tracking-wide">Operational Excellence</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed font-light">Optimasi alur kerja dan restrukturisasi manajemen untuk efisiensi operasional yang maksimal.</p>
+                </div>
+                <div class="bg-white p-12 rounded-xl border border-slate-100 card-stat transition-all duration-300 shadow-sm hover:shadow-2xl">
+                    <i class="fas fa-users-cog text-3xl text-blue-600 mb-8"></i>
+                    <h4 class="text-lg font-bold mb-4 uppercase tracking-wide">Change Management</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed font-light">Membimbing organisasi melalui proses transformasi budaya dan teknologi dengan gangguan minimal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="profile" class="py-24 px-6 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-20">
+            <div class="md:w-1/2">
+                <h3 class="text-3xl md:text-5xl font-extrabold mb-8 text-slate-900 leading-tight uppercase">Berbasis di <br><span class="text-blue-600">Bournemouth</span>, <br>Menjangkau Global.</h3>
+                <p class="text-slate-600 mb-8 leading-relaxed font-light text-lg">Beroperasi dari Broadway Lane, PMV Group Limited memadukan etos kerja lokal Dorset dengan perspektif strategi internasional. Kami berdedikasi pada prinsip manajemen yang berorientasi pada data dan integritas tinggi.</p>
+                
+                <div class="grid grid-cols-2 gap-8 mb-8">
+                    <div class="border-l-4 border-slate-900 pl-4">
+                        <p class="text-2xl font-extrabold text-slate-900">SIC 70229</p>
+                        <p class="text-[10px] text-slate-400 uppercase tracking-widest font-bold">Industry Code</p>
+                    </div>
+                    <div class="border-l-4 border-blue-600 pl-4">
+                        <p class="text-2xl font-extrabold text-slate-900">Dorset</p>
+                        <p class="text-[10px] text-slate-400 uppercase tracking-widest font-bold">Regional HQ</p>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative">
+                <div class="bg-slate-900 p-12 rounded-2xl shadow-3xl relative z-10">
+                    <p class="text-blue-400 font-bold text-[10px] uppercase tracking-widest mb-4">Official Address</p>
+                    <p class="text-white text-2xl font-bold italic leading-relaxed mb-8">"40 Broadway Lane, Bournemouth, BH8 0AA, United Kingdom"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center">
+                            <i class="fas fa-map-marked-alt text-blue-400"></i>
+                        </div>
+                        <span class="text-slate-400 font-bold uppercase tracking-widest text-[10px]">Registered in England & Wales</span>
+                    </div>
+                </div>
+                <div class="absolute -top-10 -right-10 w-40 h-40 bg-blue-600/10 rounded-full blur-3xl"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-slate-950 text-white py-24 px-6 relative overflow-hidden">
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <h2 class="text-4xl md:text-6xl font-extrabold mb-8 tracking-tighter uppercase">Siap Meningkatkan <br>Bisnis Anda?</h2>
+            <p class="text-slate-400 mb-12 text-lg font-light">Diskusikan kebutuhan manajemen strategis perusahaan Anda dengan tim konsultan ahli kami hari ini.</p>
+            
+            <div class="flex flex-col md:flex-row gap-6 justify-center items-center mb-16">
+                <div class="flex items-center gap-4 bg-slate-900/50 border border-slate-800 px-8 py-5 rounded-xl w-full md:w-auto">
+                    <i class="fas fa-envelope text-blue-500"></i>
+                    <span class="font-bold tracking-tight text-sm">enquiry@pmvgroup.co.uk</span>
+                </div>
+                <div class="flex items-center gap-4 bg-slate-900/50 border border-slate-800 px-8 py-5 rounded-xl w-full md:w-auto">
+                    <i class="fas fa-phone-alt text-blue-500"></i>
+                    <span class="font-bold tracking-tight text-sm">+44 1202 123456</span>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center pt-12 border-t border-slate-900 gap-8">
+                <div class="flex items-center gap-3">
+                    <div class="bg-blue-600 p-1.5 rounded">
+                        <span class="text-white text-xs font-black">P</span>
+                    </div>
+                    <span class="text-xs font-extrabold tracking-[0.3em] uppercase">PMV Group Limited</span>
+                </div>
+                <p class="text-[9px] text-slate-500 uppercase tracking-[0.4em] font-bold">
+                    &copy; 2026 PMV Group Limited. All rights reserved.
+                </p>
+            </div>
+        </div>
+        
+        <div class="absolute -bottom-20 -left-20 w-80 h-80 bg-blue-900/10 rounded-full blur-[100px]"></div>
+    </footer>
+
+</body>
+</html>
